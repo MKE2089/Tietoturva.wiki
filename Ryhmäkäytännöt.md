@@ -6,3 +6,6 @@ Toimialuetta koskevaan ryhmäkäytäntöön tehtiin seuravat muutokset:
 * Ainoastaan järjestelmänvalvoja voi avata lukituksen.
 * Virheellisten salasanojen laskuri nollautuu 24 tunnissa.
 * Pakotettu uloskirjautuminen sallittujen kirjautumisaikojen ulkopuolella.
+
+
+
