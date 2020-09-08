@@ -1,4 +1,4 @@
-Käyttäjien tärkeimmät asetukset voidaan dokumentoida PowerShell-scriptillä 'Users-script.ps1'.
+Käyttäjien tärkeimmät asetukset voidaan dokumentoida PowerShell-scriptillä ```'Users-script.ps1' ```.
 
 ```powershell
 
@@ -16,3 +16,17 @@ $Kayttäjät | Export-Csv -Encoding Unicode -Delimiter ";" -Path $Tiedosto
 
 ```
 
+# Scripti ryhmäkäytäntöjen dokumentointiin
+
+# Ryhmäkäytännön voi dokumentoida scriptin ``` 'GPOraportti.ps1' ``` avulla:
+
+```powershell
+# Scripti, joka tuottaa HTML-pohjaisen raportin ryhmäkäytännöistä
+
+# Kysytään käyttäjältä tiedoston nimi ja polku
+
+$Tiedosto = Read-Host -Prompt "Anna tiedoston polku ja nimi"
+
+# Luodaan kaikki GPO:t sisältävä HTML-raportti ja tallennetaan se
+Get-GPOReport -All -ReportType Html -Path $Tiedosto
+```
