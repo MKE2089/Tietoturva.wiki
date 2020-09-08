@@ -18,7 +18,7 @@ $Kayttäjät | Export-Csv -Encoding Unicode -Delimiter ";" -Path $Tiedosto
 
 # Scripti ryhmäkäytäntöjen dokumentointiin
 
-# Ryhmäkäytännön voi dokumentoida scriptin ``` 'GPOraportti.ps1' ``` avulla:
+## Ryhmäkäytännön voi dokumentoida scriptin ``` 'GPOraportti.ps1' ``` avulla:
 
 ```powershell
 # Scripti, joka tuottaa HTML-pohjaisen raportin ryhmäkäytännöistä
