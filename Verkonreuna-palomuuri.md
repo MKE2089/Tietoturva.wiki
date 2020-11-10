@@ -6,7 +6,7 @@ Palomuuria ja konfiguraatiota testataaan
 ## Palomuurin verkkoliitynnät
 
 
-## CEntos8-palomuuriasetukset
+## Centos8-palomuuriasetukset
 Käyttöjärjestelmä Centos 8
 | Tunnus | Salasana |
 |---|---|
