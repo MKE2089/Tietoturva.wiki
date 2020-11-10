@@ -16,11 +16,11 @@ markomuuro | Q2werty
 ### Palomuurin graafinen käyttöliittymä
 Koneeseen asennettiin firewall-config GUI komennolla 
 
-´´´
+```
 yum install firewall-config
-´´´
+```
 
-## Määritellyt säännnöt
+### Määritellyt säännnöt
 
 ```
 public
