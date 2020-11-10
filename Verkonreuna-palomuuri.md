@@ -11,7 +11,7 @@ Käyttöjärjestelmä Centos 8
 | Tunnus | Salasana |
 |---|---|
 root | Q2werty
-markomuuro | Q2wertyy
+markomuuro | Q2werty
 
 ### Palomuurin graafinen käyttöliittymä
 Koneeseen asennettiin firewall-config GUI komennolla ´´´yum install firewall-config´´´
